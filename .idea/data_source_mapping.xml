@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/src/main/java/org/example/Dao/BookDao.java" value="0c7bb045-87eb-4f15-a480-fce2a60a84b8" />
+    <file url="file://$PROJECT_DIR$/src/main/java/org/example/Dao/BorrowRecordDao.java" value="0c7bb045-87eb-4f15-a480-fce2a60a84b8" />
+    <file url="file://$PROJECT_DIR$/src/main/java/org/example/Dao/ReaderDao.java" value="0c7bb045-87eb-4f15-a480-fce2a60a84b8" />
+    <file url="file://$PROJECT_DIR$/src/main/resources/sql/data.sql" value="0c7bb045-87eb-4f15-a480-fce2a60a84b8" />
+    <file url="file://$PROJECT_DIR$/src/main/resources/sql/schema.sql" value="0c7bb045-87eb-4f15-a480-fce2a60a84b8" />
+  </component>
+</project>

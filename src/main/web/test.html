@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>新书入库 - 图书馆管理系统</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; }
+        .form-container { max-width: 500px; padding: 20px; border: 1px solid #ddd; border-radius: 8px; background: #f9f9f9; }
+        .form-group { margin-bottom: 15px; }
+        .form-group label { display: block; margin-bottom: 5px; font-weight: bold; }
+        .form-group input { width: 100%; padding: 8px; box-sizing: border-box; border: 1px solid #ccc; border-radius: 4px; }
+        .btn-submit { background-color: #28a745; color: white; padding: 10px 15px; border: none; border-radius: 4px; cursor: pointer; width: 100%; font-size: 16px;}
+        .btn-back { display: inline-block; margin-top: 15px; text-decoration: none; color: #007bff; }
+        .error-msg { color: red; background: #ffe6e6; padding: 10px; margin-bottom: 15px; border-radius: 4px; border: 1px solid red; }
+    </style>
+</head>
+<body>
+
+<div class="form-container">
+    <h2>📝 新书入库</h2>
+
+    <!-- 原先的 JSP 错误提示区域，纯 HTML 中可以先隐藏或用作占位 -->
+    <!--
+    <div class="error-msg">这里显示错误信息（如：该 ISBN 已存在）</div>
+    -->
+
+    <!-- action 可以是后端接口地址，如果是纯前端演示，可以留空或写 # -->
+    <form action="/book/add" method="post">
+        <div class="form-group">
+            <label>ISBN (必填，需唯一)</label>
+            <input type="text" name="isbn" required placeholder="请输入 13 位 ISBN 号">
+        </div>
+        <div class="form-group">
+            <label>书名 (必填)</label>
+            <input type="text" name="title" required placeholder="请输入书名">
+        </div>
+        <div class="form-group">
+            <label>作者</label>
+            <input type="text" name="author" placeholder="请输入作者姓名">
+        </div>
+        <div class="form-group">
+            <label>价格 (元)</label>
+            <input type="number" step="0.01" name="price" placeholder="0.00">
+        </div>
+        <div class="form-group">
+            <label>入库库存 (必填，不能为负)</label>
+            <input type="number" name="stock" min="0" required placeholder="请输入入库数量">
+        </div>
+        <div class="form-group">
+            <label>分类</label>
+            <input type="text" name="category" placeholder="如：计算机、文学">
+        </div>
+
+        <button type="submit" class="btn-submit">确认入库</button>
+    </form>
+
+    <a href="/book/list" class="btn-back">⬅ 返回列表</a>
+</div>
+
+</body>
+</html>
